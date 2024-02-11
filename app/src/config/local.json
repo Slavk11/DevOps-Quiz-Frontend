@@ -1,0 +1,11 @@
+{
+  "MAIN_URL": "https://app.enquiz.io/",
+  "API_URL": "https://api.enquiz.io/rpc",
+  "COOKIE_DOMAIN": "",
+  "QUIZZ_URL": "https://show.enquiz.io/",
+  "TEMPLATE_URL": "https://show.enquiz.io/template/",
+  "IMAGE_UPLOAD_URL": "https://upload.enquiz.io/upload/quiz",
+  "LEAD_EXPORT": "https://upload.enquiz.io/download/lead_export?",
+  "IMAGE_RESIZE_URL": "https://resize.enquiz.io",
+  "TEMPLATE_THEMES": ["auto", "business",  "health", "education", "real_estate", "travel", "family", "finances", "electronics", "building", "law", "other"]
+}

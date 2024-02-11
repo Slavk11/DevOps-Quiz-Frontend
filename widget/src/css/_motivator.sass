@@ -1,0 +1,642 @@
+.motivator-container
+  max-height: unset !important
+  overflow: auto !important
+.motivator
+  position: relative
+  width: calc(90% + 30px)
+  max-width: 900px
+  padding-bottom: 50px
+  min-height: 100%
+  .subdivtext-logo
+    position: absolute
+    left: 50%
+    transform: translateX(-50%)
+    padding-bottom: 20px
+    .logo-motivator
+      position: unset
+      transform: unset
+
+@media (max-height: 800px)
+  // .quiz-modal
+  //   margin-top: 3vh !important
+@media (max-width: 450px)
+  .quiz__title::after
+    width: calc(100% + 20px) !important
+  .navigation__button.next
+    width: 100px !important
+  .quiz__question-title
+    margin-top: 0 !important
+    #quiz__question
+
+      line-height: 24px
+  .quiz__footer
+    padding-left: 0 !important
+    padding-right: 0 !important
+  .quiz-modal__container.container
+    min-height: unset !important
+  .discount__heading.mobile-discount
+    font-size: 14px !important
+    display: flex !important
+    flex-wrap: wrap !important
+    line-height: 14px !important
+  .right-side.mobile
+    margin-top: 0 !important
+    margin-bottom: 1vh !important
+    min-width: unset !important
+  .button__popup
+    padding: 15px 10px !important
+    font-size: 14px !important
+  .discount__wrapper.bottom
+    height: 40px !important
+  .navigation__buttons
+    align-items: center
+  .contacts-side
+    .navigation__button
+      width: 100% !important
+.logo-motivator
+  transform: translateX(-50%)
+  min-width: 250px
+  position: absolute
+  left: 50%
+  bottom: 18px
+  display: flex
+  align-items: center
+  justify-content: center
+  &.mobile-log
+    display: none
+    p
+      margin-bottom: 0px
+      margin-right: 10px
+      font-size: 13px
+      color: #8b919d !important
+  @media (max-width: 1024px)
+    &.mobile-log
+      display: flex !important
+    &.desk-log
+      display: none !important
+  &.question-logo-fixed
+    position: fixed
+    bottom: 1vh
+    display: none
+    @media (max-width: 574px)
+      display: flex
+  p
+    margin-bottom: 0px
+    margin-right: 10px
+    font-size: 13px
+    color: #8b919d
+
+  a
+    img
+      margin-bottom: 5px
+      max-height: 22px
+
+.motivator-header
+  line-height: 1
+  margin: 0
+  font-weight: bold
+  display: flex
+  display: flex
+  flex-direction: column-reverse
+  background-color: white
+  position: relative
+  padding: 10px 24px
+  &.result-view
+    padding: 0
+    background: transparent
+  .motivator-title
+    font-size: 14px !important
+  .result-extended
+    margin-top: 20vh
+    .motivator-result-description
+      p
+        margin-bottom: 15px
+      span
+        color: #d7d7d7
+  .motivator-result-description
+    p
+      &.motivator-title
+        font-size: 20px !important
+        font-weight: 600
+    .motivator-title
+      margin-bottom: 0
+      text-align: left
+      &.with-timer
+        padding-right: 250px
+    .header-parser
+      font-size: 14px
+      font-weight: 400
+      text-align: left
+      color: #c6c6c6c6
+  +media-breakpoint-up(md)
+  +media-breakpoint-up(sm)
+    > div
+      .navigation__button
+        position: absolute
+        bottom: 23px
+        right: 28px
+        width: unset
+        span
+          margin-right: 0
+          padding: 0 18px
+  +media-breakpoint-down(xs)
+    margin: 15px 0 40px
+    text-align: center
+
+  &:before
+    content: ''
+    flex: none
+    display: inline-block
+    width: 300px
+    height: 175px
+    background-size: contain
+    background-repeat: no-repeat
+    background-position: center center
+    margin: 30px 0 20px
+    +media-breakpoint-down(sm)
+      width: 285px
+    +media-breakpoint-down(xs)
+      width: 285px
+      margin: 0 auto
+  .motivator-title
+    margin-bottom: 0
+    font-size: 28px
+    color: black
+    font-weight: 300
+  span
+    color: #757575
+    font-weight: 300
+    font-size: 21px
+    display: block
+  .header-parser
+    width: 100%
+    margin-top: 15px
+    iframe
+      width: 100%
+      max-width: 400px
+      max-height: 250px
+      float: left
+.motivator-answers
+  width: fit-content
+  justify-content: flex-start
+  flex-wrap: wrap
+  margin: auto !important
+  overflow: auto
+  width: 100%
+  padding: 10px 0 10px 0
+  overflow-x: hidden
+  display: grid
+  grid-template-columns: repeat(4, 1fr)
+  grid-gap: 15px
+  @media  (max-width: 768px)
+    grid-template-columns: repeat(3, 1fr)
+  +media-breakpoint-up(sm)
+    margin: -7px
+    // display: flex
+    // flex-wrap: wrap
+  +media-breakpoint-down(xs)
+    margin: -14pxmotivator-button
+
+  .motivator-button
+    +media-breakpoint-up(sm)
+      margin: 0
+    +media-breakpoint-down(xs)
+      margin: 14px
+.motivator-button
+  // input[type=checkbox]:checked + span:before
+  //   content: ''
+  //   background-image: url('../img/check.svg')
+  //   background-repeat: no-repeat
+  //   background-position: center
+  //   background-size: 16px
+  //   position: absolute
+  //   width: 30px
+  //   height: 30px
+  //   border-radius: 100%
+  //   -webkit-border-radius: 100%
+  //   top: -12px
+  //   left: -12px
+  &.active
+    input[type=checkbox]:checked + span:before
+      content: none
+  &.with-img
+    .label
+      max-height: 300px
+      height: 300px
+      span
+        text-align: center
+    input[type=checkbox]:checked + span:before
+      top: 18px
+      left: 12px
+
+.motivator-button
+  align-items: center
+  position: relative
+  text-align: center
+  margin: 0 10px
+  background: #FFFFFF
+  cursor: pointer
+
+  .label
+    min-height: 72px
+    margin: 0
+    border-radius: 0
+    padding: 18px 22px
+    position: relative
+    flex-direction: column
+    mix-blend-mode: normal
+    border: 1px solid #D9D9D9
+    box-sizing: border-box
+    justify-content: center
+    border: 0
+    +media-breakpoint-up(sm)
+      display: flex
+      align-items: center
+      // height: 100%
+    >span
+      color: #4A4A4A
+      font-size: 16px
+      font-weight: 400
+      height: 100%
+      display: flex
+      flex-direction: column
+      justify-content: space-between
+      justify-content: center
+      text-align: left
+      img
+        width: 100%
+  &.without-image
+    display: table
+    border-radius: 8px
+    height: fit-content
+    &.active
+      .label
+        padding-right: 50px
+  &.with-image
+    // min-width: 210px
+    // max-width: 210px
+    border-radius: 8px
+    margin-left: 0
+    img
+      border-radius: 6px
+    &:nth-child(4), &:nth-child(8), &:nth-child()
+      margin-right: 0
+    &.active
+      padding: 0
+      span
+        padding-right: 0!important
+    .label
+      height: 100%
+      min-height: 290px
+      >span
+        justify-content: space-between
+        text-align: center
+        span
+          line-height: 22px
+    button
+      top: -1px
+      left: -1px
+      right: 0
+      border: none
+      height: 58px
+      width: calc(100% + 2px)
+  &.step-back
+    box-shadow: 0 0 3px 0px #303030
+    // width: 240px
+    min-height: 72px
+    display: flex
+    align-items: center
+    justify-content: center
+    cursor: pointer
+    border-radius: 8px
+    margin-left: 0
+    label
+      padding: 12px 18px
+      color: #fff
+      font-weight: 400
+      font-size: 18px
+      border: none !important
+      opacity: 1
+      display: flex
+      justify-content: center
+      margin: 0
+      i
+        margin-right: 5px
+  &.active
+    .label
+      border: 5px solid
+      span
+        padding-right: 50px
+  // +media-breakpoint-up(sm)
+  //   display: inline-flex
+  // +media-breakpoint-down(xs)
+  //   display: flex
+
+  button
+    right: -1px
+    top: -5px
+    height: calc(100% + 10px)
+    width: 120px
+    position: absolute
+    border-radius: 0
+    cursor: pointer
+    color: white !important
+    font-weight: 700
+    font-size: 17px
+    text-transform: uppercase
+    display: flex
+    align-items: center
+    justify-content: center
+    &.step-back
+      cursor: pointer
+      position: unset
+      height: 64px
+      label
+        padding: 16px
+    i
+      margin-left: 8px
+      font-size: 20px
+
+  input[type=checkbox]
+    display: none
+
+  &.image .label
+    border-radius: 3px
+    padding: .25em
+
+    img
+      height: 200px
+      max-height: 200px
+      min-width: 200px
+      +media-breakpoint-down(xs)
+        height: 140px
+        max-height: 140px
+        min-width: 140px
+
+.motivator-timer
+  +media-breakpoint-up(sm)
+    position: absolute
+    top: 15px
+    right: 0
+  +media-breakpoint-down(xs)
+    margin: 20px 0
+    text-align: center
+
+@media (max-width: 767px)
+  .contacts-side
+    grid-template-columns: repeat(auto-fill, 99%) !important
+  .quiz-modal__container.container
+    height: 85vh
+    min-height: 650px
+  .cover-content.with-img
+    > div .logo-motivator
+      left: 50% !important
+      min-width: 300px
+    .cover-content-right-site
+      padding: 30px 20px
+      .heading__main
+        margin-bottom: 15px
+  .motivator-answers
+    justify-content: center
+  .quiz-form__radio
+    label
+      // padding: 8px 20px
+  .navigation__buttons
+    justify-content: flex-end !important
+    .navigation__button
+      width: 180px
+      height: 60px
+    &-contacts
+      .navigation__button
+          height: 80px !important
+        
+  .quiz-custom-content
+    overflow-x: hidden
+  .main-section.motivator-container
+    >div
+      padding-top: 35px !important
+  .container
+    &.motivator
+      .logo-motivator
+        margin-top: 40px
+        .motivator-header
+          .header-parser
+            max-width: 320px
+            max-height: 200px
+        .motivator-answers
+          display: flex
+          justify-content: flex-start
+          .motivator-button
+            margin: 10px
+            display: inline-block !important
+            .label
+              >button
+                font-size: 15px
+            &.with-image
+              height: unset
+              max-height: unset
+              input[type=checkbox]:checked + span
+                padding-left: 0px
+              input[type=checkbox]:checked + span:before
+                top: 0px
+                left: -10px
+            input[type=checkbox]:checked + span:before
+              background-size: 14px
+              width: 24px
+              height: 24px
+              top: 50%
+              left: 16px
+              transform: translateY(-50%)
+            input[type=checkbox]:checked + span
+              padding-left: 26px
+            &.active
+              input[type=checkbox]:checked + span
+                padding-left: 0
+            &.with-img
+              label
+                max-height: 300px
+                height: 300px
+              input[type=checkbox]:checked + span:before
+                top: 18px
+                left: 12px
+
+@media (max-width: 576px)
+  .quiz-modal__container.container
+    height: 90vh
+  .quiz-form__salary
+    .range-count
+      &-box
+        margin-bottom: 20px
+  input[type='radio']
+    min-width: 29px !important
+    height: 29px
+    width: 29px
+  .container.quiz-modal__container .quiz__container .quiz__result .quiz__result-body
+    height: calc( 100% - 60px )
+    img
+      max-height: 250px
+  .quiz__question-block.block-contact #quiz__title
+    margin-bottom: 0 !important
+  .quiz__result-body-title
+    // margin-bottom: auto !important
+  .quiz-custom-content-base
+    display: flex
+    flex-direction: column
+    .quiz-custom-content-base_title
+      font-size: 12px
+      line-height: 14px
+    .quiz__title
+      min-height: 35px
+      height: 35px
+    .quiz__question-block
+      height: calc(100% - 100px) !important
+      justify-content: end
+      padding-bottom: 80px
+      position: relative
+      #quiz__question
+        overflow: none !important
+        max-height: unset !important
+      .wrapper__form-mobile
+        // height: 100%
+        align-items: flex-start
+        margin-bottom: 0
+        max-height: unset
+        padding: 0 !important
+        height: 100%
+        >form
+          height: unset !important
+          padding: 0
+        // .wrapper__form-mobile > form, .quiz-form__salary, .with-img, .quiz-form__file, .select-option
+        //   padding-left: 2% !important
+      .right-side
+        &.mobile
+          margin-bottom: 2vh !important
+          padding: 10px !important
+    .desktop.quiz__footer
+        position: absolute
+        bottom: 0
+        left: 0
+        padding: 0
+        z-index: 9999999999999999999
+        padding-top: 10px !important
+        background-color: #ffffff
+        .navigation
+          margin-bottom: 0
+          min-height: 40px
+          .discount__wrapper.bottom
+            margin-bottom: 0
+  .motivator-title
+    &.with-timer
+      padding-right: 0 !important
+  .container.motivator
+    width: 100%
+    height: max-content
+    padding-bottom: 35px
+    .logo-motivator
+      min-width: 240px
+      padding-left: 0
+      justify-content: center
+      p
+        margin-right: 10px
+        white-space: nowrap
+      img
+        width: 100px
+    .motivator-result-description
+      padding-left: 15px
+    .motivator-header
+      margin: 0
+      padding: 10px 0 20px 0
+      .motivator-result-description
+        overflow-y: unset !important
+    .motivator-answers-content
+      padding-bottom: 40px !important
+      .motivator-answers
+        overflow-x: hidden
+        grid-template-columns: repeat(2, 1fr)
+        .motivator-button
+          align-items: flex-start
+          text-align: left
+          flex-wrap: wrap
+          margin: 4px
+          display: inline-block
+          &.step-back
+            text-align: center !important
+            align-items: center
+            display: flex
+          button
+            right: 0
+          &.with-image
+            input[type=checkbox]:checked + span:before
+              top: 0px
+              left: -10px
+          .label
+            margin: 0 !important
+            display: flex
+            padding: 15px 10px
+          &.active
+            .label
+              // min-width: 200px
+              span
+                text-align: left
+            &.with-image
+              .label
+                span
+                  text-align: center
+  .quiz-custom-content-base
+    .quiz__title
+      margin-top: 15px
+      margin-bottom: 0
+      &::after
+        top: -15px
+        bottom: unset
+    .quiz__question-title
+      margin-bottom: 10px !important
+      >p
+        font-size: 18px !important
+      .quiz__question-title-multiply
+        font-size: 14px !important
+    .navigation__buttons
+        &-contacts
+          .navigation__button
+              height: 80px !important
+    .navigation__button
+      &.next
+        height: 55px
+        margin-bottom: 0
+        font-size: 13px
+      &.prev
+        height: 55px
+        width: 55px
+  .quiz__discount
+    .discount__wrapper
+      &.bottom
+        max-height: 55px
+        height: 55px !important
+        min-height: unset !important
+  .quiz-custom-content .right-side.mobile .specialist-side > div
+    p
+      font-size: 12px !important
+      font-weight: 700
+    span
+      font-size: 10px !important
+    .custom-tooltip p
+      font-size: 9px !important
+      line-height: 14px
+  .quiz-custom-content .right-side.mobile .specialist-side > .specialist-image
+    margin-right: 10px !important
+    height: 60px !important
+    width: 60px !important
+    &::after
+      width: 8px !important
+      height: 8px !important
+      right: 6px !important
+      bottom: 6px !important
+@media (max-width: 544px)
+  .quiz-custom-content-base
+    padding-bottom: 15px !important
+    padding-right: 10px !important
+    padding-left: 10px !important
+  .is-contact-form .quiz-custom-content-base_title-container
+    padding-top: 0
+  .quiz-custom-content-base_title-container
+    padding-top: 10px

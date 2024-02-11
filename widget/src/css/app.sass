@@ -1,0 +1,279 @@
+//loader
+.loader
+  display: flex
+  flex-direction: column
+  margin: auto
+
+.fadein
+  animation: animationFrames_fadein ease-in-out 1s
+  animation-iteration-count: 1
+  transform-origin: 50% 50%
+
+@keyframes animationFrames_fadein
+  0%
+    opacity: 0
+  100%
+    opacity: 1
+
+.fadeout
+  animation: animationFrames_fadeout ease-in-out 1s
+  animation-iteration-count: 1
+  transform-origin: 50% 50%
+
+@keyframes animationFrames_fadeout
+  0%
+    opacity: 1
+  100%
+    opacity: 0
+
+::-webkit-scrollbar-track
+  background: white !important
+::-webkit-scrollbar
+  width: 6px !important
+::-webkit-scrollbar-thumb
+  background: #E7E7E7 !important
+::-webkit-scrollbar-thumb:hover
+  background: #acacac !important
+
+.bgCover
+  background-size: cover !important
+
+.fade-enter
+  opacity: 0.01
+
+.fade-enter-active
+  opacity: 1
+  transition: opacity 500ms ease-in
+
+.fade-exit
+  opacity: 1
+
+.fade-exit-active
+  opacity: 0.01
+  transition: opacity 500ms ease-in
+
+.fade-appear
+  opacity: 0.01
+
+.fade-appear.fade-appear-active
+  opacity: 1
+  transition: opacity .5s ease-in
+
+.quiz-modal
+  display: block
+  margin: auto
+  border-radius: 10px
+  position: relative
+.get-message
+  margin-top: auto
+  img
+    width: 10px
+    transform: rotate(90deg)
+.quiz__container
+  min-height: 350px
+  position: relative
+  height: 100%
+  display: flex
+  flex-direction: column
+  justify-content: space-between
+.quiz-custom-content
+  width: 100%
+  height: 100%
+  display: flex
+  justify-content: space-between
+  .right-side
+    width: 45%
+    max-width: 330px
+    min-width: 330px
+    height: auto
+    background-color: #F5F5F5
+    padding-top: 26px
+    border-top-right-radius: 10px
+    border-bottom-right-radius: 10px
+    &.mobile
+      display: none
+      width: 100%
+      max-width: unset
+      height: unset
+      padding: 10px 20px
+      margin-bottom: 10px !important
+      order: -1
+      &.active
+        .get-message
+          img
+            transform: rotate(-90deg)
+      .specialist-side
+        position: relative
+        display: flex
+        width: 100%
+        align-items: flex-start
+        margin: 0
+        >.specialist-image
+          margin: 0 30px 0 10px
+          min-width: 90px
+          height: 90px
+        >div
+          text-align: left
+          line-height: 20px
+          p
+            margin-bottom: 4px
+            font-size: 14px
+            font-weight: 500
+          span
+            font-size: 14px
+            color: #5F5F5F
+            display: block
+            margin-bottom: 3px
+            &.get-message
+              cursor: pointer
+              color: #FF6B00
+              font-size: 12px
+    >.specialist-side
+      width: 90%
+      margin: 26px auto
+      text-align: center
+      .specialist-side-name
+        display: flex
+        text-align: left
+        p, span
+          margin-left: 15px
+        p
+          font-size: 15px
+          margin: 0 15px
+          word-break: break-all
+          font-weight: 500
+        span
+          font-size: 13px
+          color: #8b919d
+          line-height: 18px
+          display: block
+      >.specialist-role
+        // margin-top: 35px
+        padding: 10px 0px
+        position: relative
+        text-align: left
+        span
+          color: #666666
+          padding: 0 10px
+          overflow-y: auto
+          overflow-x: hidden
+          max-height: 320px
+          font-size: 13px
+          font-weight: 400
+          line-height: 24px
+          display: inline-block
+      .specialist-image
+        border-radius: 100% !important
+        background-repeat: no-repeat
+        background-size: cover
+        width: 80px
+        height: 80px
+        max-width: 80px
+        min-width: 80px
+        margin: 0 0 20px
+        background-position: 50%
+        position: relative
+        &::after
+          content: ""
+          width: 12px
+          height: 12px
+          position: absolute
+          border-radius: 12px
+          background: #3caa3c
+          right: 10px
+          bottom: 7px
+          border: 2px solid white
+      >p
+        font-weight: 500
+        font-size: 14px
+        color: #000000
+        line-height: 20px
+        margin-bottom: 7px
+      >span
+        font-size: 14px
+        line-height: 16px
+        color: #5F5F5F
+        display: block
+        width: 80%
+        margin: auto
+.result_image
+  max-width: 100%
+.quiz__rezult_description
+  line-height: 22px
+
+.coder-padding
+  padding-top: 24%
+
+.jcCenter
+  justify-content: center
+
+.hFull
+  height: 100%
+  min-height: 100vh
+
+.main-section
+  display: flex
+  overflow: hidden
+  height: 100%
+  min-width: 100%
+  width: 1px
+  overflow-y: auto
+  &.motivator-container
+    align-items: flex-start
+    height: 100% !important
+    >div
+      display: flex
+      justify-content: center
+      align-items: center
+      align-items: unset
+      padding-top: 40px
+      width: 100%
+      height: 100%
+      &.container-image-cover
+        background-size: cover !important
+
+.main-section-motivator
+  display: flex
+  height: 100%
+  min-width: 100%
+  width: 1px
+  min-height: 100vh
+  align-items: center
+
+.quiz-form__contacts-error
+  display: flex
+  align-items: center
+  justify-content: flex-start
+  border-left: 5px solid #FF3600 !important
+  padding: 15px 18px
+  background: #FFFFFF
+  box-shadow: 0px 0px 16px rgba(196, 196, 196, 0.19)
+  margin: 0 22px 16px
+  i
+    color: #FF3600
+    margin-right: 13px
+  &-text
+    color: #898989
+    font-size: 14px
+    font-weight: 400
+.wrapper__form-mobile
+  max-width: 900px
+  padding-right: 5%
+  form
+  .css-yk16xz-control, .css-1pahdxg-control
+    background: #ebeff5
+    border: none
+    border-radius: 4px !important
+  .css-26l3qy-menu
+    margin-top: 0
+  .css-1n7v3ny-option, .css-yt9ioa-option
+    font-size: 13px
+    &:hover
+      color: white
+  .css-4ljt47-MenuList
+    padding-top: 0 !important
+  .css-1pahdxg-control:hover
+    border-radius: 4px !important
+    border: none
+  .select-option
+    padding: 0

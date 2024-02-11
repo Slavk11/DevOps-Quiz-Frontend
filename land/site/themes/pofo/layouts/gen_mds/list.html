@@ -1,0 +1,11 @@
+{{ range .Site.Data.templates.quiz_templates }}
+
+echo "---" > ./content/templates/{{.id}}.md
+echo 'title: "Шаблон квиза: {{.title}}"' >> ./content/templates/{{.id}}.md
+echo 'description: "{{.quiz_description}}"' >> ./content/templates/{{.id}}.md
+echo 'slug: "{{.id}}"' >> ./content/templates/{{.id}}.md
+echo 'draft: false' >> ./content/templates/{{.id}}.md
+echo 'date: 2018-10-31T21:28:43-05:00' >> ./content/templates/{{.id}}.md
+echo "---" >> ./content/templates/{{.id}}.md
+
+{{ end }}

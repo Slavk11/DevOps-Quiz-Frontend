@@ -1,0 +1,131 @@
+{
+   "allow_skip_contacts":true,
+   "ask_contacts":[["name", true], ["phone", "required"], ["email", "required"], ["whatsapp", false], ["telegram", false], ["viber", false], ["skype", false]],
+   "background_image":"https://greentask.in/upload/original/attachments/18/06/07/14/a73171ba-e2ef-41a3-601d-973c8a57b19b.jpeg",
+   "button_text":"Пройти тест",
+   "discount_increase_by":0.5,
+   "discount_increment":true,
+   "discount_offer":true,
+   "discount_volume":5,
+   "elements_color":"#ff6161",
+   "enable_quiz":true,
+   "expert_image":"",
+   "expert_name":"Иван Конюхов",
+   "expert_position":"Ведущий инженер",
+   "initial_state":"cover",
+   "language":"ru",
+   "major_color":"#50C1E9",
+   "placement_type":"built-in",
+   "privacy_policy_text":"Введенные данные строго обрабатываются политикой строгой конфиденциальности",
+   "questions":[
+      {
+         "allow_multiple":false,
+         "answers":[
+            {
+               "answer_title":"Мальчик",
+               "skip_to":2
+            },
+            {
+               "answer_description":"Должен быть переход на вопросы для девочек",
+               "answer_title":"Девочка",
+               "skip_to":3
+            },
+            {
+               "answer_title":"Пока не понял",
+               "skip_to":"next"
+            }
+         ],
+         "image_placement":"right-image",
+         "question_kind":"option",
+         "question_title":"Кто вы?"
+      },
+      {
+         "allow_multiple":false,
+         "answers":[
+            {
+               "answer_description":"Переход к форме контактов",
+               "answer_title":"В красные",
+               "skip_to":"lead_form"
+            },
+            {
+               "answer_description":"Переход к форме контактов",
+               "answer_title":"В радиоуправляемые",
+               "skip_to":"lead_form"
+            },
+            {
+               "answer_description":"Переход к вопросу про машинки",
+               "answer_title":"В настоящие",
+               "skip_to":4
+            }
+         ],
+         "image_placement":true,
+         "question_kind":"option",
+         "question_title":"В какие машинки вы играете?"
+      },
+      {
+         "allow_multiple":false,
+         "answers":[
+            {
+               "answer_image":"https://greentask.in/upload/original/attachments/18/06/07/04/d4eff74b-ab06-4fba-6c3d-5fd8a7d52fbd.jpeg",
+               "answer_title":"Длинное",
+               "result_binding":3,
+               "skip_to":"result"
+            },
+            {
+               "answer_image":"https://greentask.in/upload/original/attachments/18/06/07/04/68982324-1083-4e77-67ac-9894cd9bbcd7.jpeg",
+               "answer_title":"Миди",
+               "result_binding":3,
+               "skip_to":"result"
+            },
+            {
+               "answer_image":"https://greentask.in/upload/original/attachments/18/06/07/04/1ddf2a5c-b1a5-4f77-754b-20f9ddf6b0b9.jpeg",
+               "answer_title":"Короткое",
+               "skip_to":"lead_form"
+            }
+         ],
+         "image_placement":"option-image",
+         "question_kind":"option_image",
+         "question_title":"Какое платье вы предпочитаете"
+      },
+      {
+         "allow_multiple":true,
+         "answers":[
+            {
+               "answer_title":"Volvo",
+               "skip_to":"next"
+            },
+            {
+               "answer_title":"BMW",
+               "skip_to":"next"
+            },
+            {
+               "answer_title":"Lada",
+               "skip_to":"next"
+            }
+         ],
+         "image_placement":true,
+         "question_description":"Тут тестируем множественный выбор(галочки)",
+         "question_kind":"option",
+         "question_title":"Какие марки настоящих авто вы предпочитаете"
+      }
+   ],
+   "quiz_description":"Пройдите тест и узнайте",
+   "quiz_result_text":"Спасибо за ваши ответы. Расчет стоимости: 100 рублей. В знак благодарности за потраченное время дарим скидку 146%",
+   "quiz_sys_name":"second",
+   "quiz_title":"Кто вы?",
+   "request_contacts":true,
+   "request_contacts_button":"результаты",
+   "request_contacts_details":"Введите ваши контакты чтобы увидеть результаты теста",
+   "request_contacts_title":"Мы вычисляем результаты",
+   "results":[
+      {
+         "result_description":"на этом все",
+         "result_kind":"text",
+         "result_title":"У вас отличный вкус"
+      }
+   ],
+   "results_type":"fixed",
+   "show_expert":true,
+   "show_results":true,
+   "side_image":""
+}

@@ -1,0 +1,156 @@
+baseURL = "https://devops-quiz.com/"
+languageCode = "ru-ru"
+title = "Devops quiz - продвинутый конструктор квизов с базой шаблонов"
+
+theme = "pofo"
+
+
+[params]
+
+  [params.navigation]
+    title = "Forty"
+    subtitle = "By HTML5 Up"
+    menu = "Меню"
+    # Optional logo as brand stored in img/
+    logo = "logow.png"
+
+    [[params.navigation.links]]
+    name = "Шаблоны квизов"
+    url = "/templates/"
+    
+    [[params.navigation.links]]
+    name = "Тарифы"
+    url = "/price/"
+
+    [[params.navigation.links]]
+    name = "Блог"
+    url = "/blog/"
+
+    [[params.navigation.links]]
+    name = "Вход"
+    url = "https://app.devops-quiz.com"
+
+
+    [[params.navigation.links]]
+    name = "Регистрация"
+    url = "https://app.devops-quiz.com/register"
+
+    # Add custom links here by uncommenting code below. To remove links just delete
+    # the [[params.navigation.links]] map associated with that link. Copy and paste
+    # code below if you need more links. Buttons work in the same way.
+    # [[params.navigation.links]]
+    #    name = "NameOfLink"
+    #    url = "UrlOfLink"
+
+    # Button Style 1
+    [[params.navigation.button1]]
+    name = "Создать квиз"
+    url = "https://app.devops-quiz.com/register"
+
+    # Button Style 2
+    [[params.navigation.button2]]
+    name = "Войти"
+    url = "https://app.devops-quiz.com"
+
+
+  [params.banner]
+    # To change the background image on the homepage banner, replace 'banner.jpg' in
+    # the 'static/img' folder.
+    title = "Продавайте больше c помощью квизов!"
+    call2action = "Создать квиз бесплатно"
+
+  [params.samples]
+    enable = true
+    # Display your showcases here.
+    
+    [[params.samples.showcase]]
+      title = "Пример 1"
+      subtitle = "Узнай свой уровень знания английского"
+      image = "https://storage.yandexcloud.net/senquiz/2bd31530-c02d-46a3-ac7d-220cca1f30c6.jpg"
+      id = "ejfbkqw"
+      template_id = "442330741891301378"
+
+    [[params.samples.showcase]]
+      title = "Пример 2"
+      subtitle = "Узнайте примерную стоимость установки дверей"
+      image = "https://storage.yandexcloud.net/senquiz/caa1dcff-a853-4746-8d4a-9c42bb5958bf.jpg"
+      id = "xjhgbki"
+      template_id = "369510628436344835"
+
+    [[params.samples.showcase]]
+      title = "Пример 3"
+      subtitle = "Узнайте на какую из фитнес программ вам лучше записаться"
+      image = "https://storage.yandexcloud.net/senquiz/31dc8611-7d8d-4d8c-abe3-18e906d13ae4.jpg"
+      id = "trkubyg"
+      template_id = "369515626427449347"
+    
+    [[params.samples.showcase]]
+      title = "Пример 4"
+      subtitle = "Рассчитайте примерную стоимость детского праздника"
+      image = "https://storage.yandexcloud.net/senquiz/f56b7a95-5331-4702-889c-ef0b2a45572b.jpg"
+      id = "afgbnhr"
+      template_id = "410628226241101826"
+      
+    [[params.samples.showcase]]
+      title = "Пример 5"
+      subtitle = "Разбираешься ли ты в фитнесе?"
+      image = "https://storage.yandexcloud.net/senquiz/5a08c6ec-918e-4277-a27f-5581c054f72c.jpg"
+      id = "yairihm"
+      template_id = "455897156062642177"
+
+    [[params.samples.showcase]]
+      title = "Пример 6"
+      subtitle = "Нужен ли вам перманентный макияж?"
+      image = "https://storage.yandexcloud.net/senquiz/c72d46f6-a82f-442b-a7c7-40f257ccb5f6.jpg"
+      id = "vyodhzl"
+      template_id = "552789622690545665"
+
+  [params.categories]
+    
+    [[params.categories.category]]
+      title = "Авто"
+      sys_name = "auto"
+    
+    [[params.categories.category]]
+      title = "Бизнес"
+      sys_name = "business"
+
+    [[params.categories.category]]
+      title = "Здоровье и красота"
+      sys_name = "health"
+
+    [[params.categories.category]]
+      title = "Недвижимость"
+      sys_name = "real_estate"
+
+    [[params.categories.category]]
+      title = "Образование"
+      sys_name = "education"
+    
+    [[params.categories.category]]
+      title = "Путешествия"
+      sys_name = "travel"
+
+    [[params.categories.category]]
+      title = "Семья"
+      sys_name = "family"
+
+    [[params.categories.category]]
+      title = "Строительство"
+      sys_name = "building"
+
+    [[params.categories.category]]
+      title = "Финансы"
+      sys_name = "finances"
+
+    [[params.categories.category]]
+      title = "Товары"
+      sys_name = "electronics"
+
+    [[params.categories.category]]
+      title = "Юридические услуги"
+      sys_name = "law"
+
+    [[params.categories.category]]
+      title = "Прочее"
+      sys_name = "other"

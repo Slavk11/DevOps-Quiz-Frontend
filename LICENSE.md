@@ -1,0 +1,2 @@
+Publishing this code anywhere outside of gl.lifeisfile.com is strictly PROHIBITED.
+This code is provided in educational purposes only, any commecial usage of this production code is strictly PROHIBITED.

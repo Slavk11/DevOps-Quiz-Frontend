@@ -1,0 +1,170 @@
+.chat-container
+  display: flex
+  height: 100%
+  width: 100%
+  .column__left
+    padding-bottom: 0
+  .chat-content
+    width: 100%
+.chat-wrapper
+  height: 100%
+.message-container
+  height: calc(100% - 94px)
+  overflow-y: auto
+  padding: 35px 30px
+  >div
+    .message-block
+      margin-bottom: 16px
+  .form-answer
+    width: 100%
+.message-block
+  width: 100%
+  .message-side
+    display: flex
+    align-items: flex-start
+    >.message-img
+      width: 37px
+      height: 37px
+      min-width: 37px
+      border-radius: 100%
+      border: 1px solid #979797
+      margin-right: 18px
+      background-repeat: no-repeat
+      background-size: 37px
+      background-size: cover
+      background-position: 50%
+    .message-block__message
+      padding: 18px 26px
+      display: flex
+      flex-direction: column
+      .message-block__contact-form
+        .form-group
+          >p
+            display: none 
+    .message-block__time
+      margin: auto 24px
+  &.operator
+    align-items: flex-start
+    text-align: left
+    .message-block__message
+      background-color: #F5F5F5
+      color: black
+  &.client
+    align-items: flex-end
+    text-align: right
+    color: white
+    .message-side
+      justify-content: flex-end
+      .message-block__message
+        order: 3
+        text-align: left
+  &__name, &__message, &__time
+    display: inline-flex
+
+  &__name
+    margin-right: 20px
+    font-weight: 500
+    font-size: 18px
+    line-height: 21px
+    color: #8F8F8F
+
+  &__title
+    text-align: center
+    font-weight: 500
+    font-size: 18px
+    line-height: 21px
+    color: #8F8F8F
+    display: flex
+    align-items: center
+
+    &_description
+      font-weight: 500
+      text-align: center
+      font-size: 18px
+      line-height: 21px
+      color: #8F8F8F
+      margin: 0
+
+  &__bell
+    margin-right: 10px
+
+  &__system
+    display: flex
+    align-items: center
+    justify-content: center
+    flex-direction: column
+    height: 100%
+    img
+      height: 50px
+
+  &__time
+    margin-left: auto
+    align-self: flex-end
+    font-weight: 600
+    font-size: 14px
+    line-height: 16px
+    color: #8F8F8F
+
+  &__contact-form
+    display: flex
+    align-items: center
+    justify-content: flex-start
+    width: 95%
+    margin-top: 5px
+    .react-tel-input
+      width: unset
+      input
+        border-radius: 0 !important
+    input
+      border-radius: 0
+    .chat-file-upload
+      width: 100%
+      .button__file
+        i
+          margin-right: 10px
+    .form-group
+      input
+        height: 34px
+        width: 210px
+        font-size: 15px
+        border: 1px solid #CACACA
+        padding-left: 15px
+    &_file
+      @media (max-width: 767px)
+        flex-direction: column
+        align-items: flex-start
+
+.message-container .message-block__contact-form .form-answer__send-button
+  height: 34px
+  font-size: 12px
+  width: 34px
+  min-height: 34px
+  min-width: 34px
+.form-answer
+  display: flex
+  height: 54px
+  border-top: 1px solid #E0E0E0
+  &__input
+    padding: 0 20px
+    border: none
+    flex-grow: 1
+  &__send-button
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 54px
+    height: 53px
+    border: none
+    color: white
+    font-size: 12px
+    border-radius: 0
+    margin-left: 6px
+    font-size: 24px
+    &-text
+      @media (max-width: 440px)
+        display: none
+
+    &:disabled
+      background-color: #dddddd !important
+    span
+      margin-left: 12px

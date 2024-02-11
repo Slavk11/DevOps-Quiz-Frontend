@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="54px" height="51px" viewBox="0 0 54 51" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 52.4 (67378) - http://www.bohemiancoding.com/sketch -->
+    <title>Group</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Artboard" transform="translate(-178.000000, -497.000000)">
+            <g id="Group" transform="translate(178.000000, 497.000000)">
+                <circle id="Oval" stroke="#00C87F" stroke-width="5" cx="25" cy="25.5" r="22.5"></circle>
+                <path d="M25.4496603,24.855037 L44.7389975,5.37234216 C45.8905769,4.20921928 47.7660365,4.20921928 48.9176159,5.37234216 L51.144687,7.62173761 C52.2851293,8.7738576 52.2851293,10.6334408 51.1445369,11.7854666 L27.5388194,35.6278095 C26.3871695,36.7907554 24.5118268,36.7907554 23.3602724,35.6276578 L12.855313,25.0173959 C11.7148707,23.8652759 11.7148707,22.0056927 12.8554631,20.8536669 L15.0825342,18.6042715 C16.2341842,17.4413255 18.1095268,17.4413255 19.2610812,18.6044231 L25.4496603,24.855037 Z" id="Path" stroke="#FFFFFF" stroke-width="4" fill="#000000"></path>
+            </g>
+        </g>
+    </g>
+</svg>

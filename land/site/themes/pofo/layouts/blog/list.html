@@ -1,0 +1,51 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+    {{ partial "header.html" . }}
+    
+    <body>
+        <!-- start header -->
+        {{ partial "nav.html" . }}
+        <!-- end header -->
+
+        <section class="padding-35px-top blog">
+            <div class="container-content">
+                <main class="">
+                    {{ range .Pages.ByWeight }}
+                    <!-- start post item --> 
+                    <div class="equalize sm-equalize-auto blog-post-content margin-50px-bottom padding-50px-bottom  border-bottom border-color-extra-light-gray sm-margin-30px-bottom sm-padding-30px-bottom xs-text-center sm-no-border">
+                        <div class="blog-image col-md-5 no-padding sm-margin-30px-bottom xs-margin-20px-bottom sm-no-margin-right display-table">
+                            <div class="display-table-cell">
+                                <a href="{{.Permalink}}"><img src="https://resize.enquiz.io/400x300/{{ .Params.Image }}" alt=""></a>
+                            </div>
+                        </div>
+                        <div class="blog-text col-md-6 display-table no-padding">
+                            <div class="display-table-cell">
+                                <div class="content margin-40px-bottom sm-no-padding-left ">
+                                    <a href="{{.Permalink}}" class="text-extra-dark-gray margin-5px-bottom main-font text-extra-large font-weight-600 display-inline-block">{{.Params.Title}}</a>
+                                    <div class="text-medium-gray text-extra-small margin-15px-bottom text-uppercase main-font"><span>{{ dateFormat " 2. 1. 2006" .Params.Date }}</span></div>
+                                    <p class="no-margin width-95">{{ .Params.Description }}</p>
+                                </div>
+                                <a class="btn-green type-2 text-uppercase" href="{{.Permalink}}">Читать</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end post item -->  
+                    {{ end }}
+                    
+                    </main>
+                    <!-- {{ partial "blog_side.html" . }} -->
+                    
+            </div>
+        </section>
+        
+        {{ partial "footer.html" . }}
+        <!-- end footer -->
+        <!-- start scroll to top -->
+        <a class="scroll-top-arrow" href="javascript:void(0);"><i class="ti-arrow-up"></i></a>  
+        <!-- end scroll to top -->
+        <!-- javascript libraries -->
+        {{ partial "js.html" . }}
+        
+    </body>
+</html>

@@ -1,0 +1,58 @@
+{
+    "name": "front_source",
+    "version": "0.1.0",
+    "private": true,
+    "dependencies": {
+        "@fortawesome/fontawesome-free": "^5.15.0",
+        "classnames": "^2.2.6",
+        "deep-copy": "^1.4.2",
+        "deep-eql": "^3.0.1",
+        "jdenticon": "^2.1.0",
+        "node-sass": "^4.14.1",
+        "rc-slider": "^8.6.1",
+        "react": "^16.8.4",
+        "react-beautiful-dnd": "^10.1.0",
+        "react-bootstrap-sweetalert": "^5.1.15",
+        "react-color": "^2.18.1",
+        "react-copy-to-clipboard": "^5.0.2",
+        "react-dnd": "^7.3.2",
+        "react-dnd-html5-backend": "^7.2.0",
+        "react-dom": "^16.8.4",
+        "react-intl": "^2.8.0",
+        "react-loader-spinner": "^3.1.14",
+        "react-paginate": "^6.3.0",
+        "react-redux": "^6.0.1",
+        "react-router-dom": "^5.0.0",
+        "react-s-alert": "^1.4.1",
+        "react-scripts": "^2.1.8",
+        "react-sortable-hoc": "^1.8.3",
+        "react-tippy": "^1.2.3",
+        "react-tooltip": "^3.10.0",
+        "reactstrap": "^7.1.0",
+        "redux": "^4.0.1",
+        "redux-devtools-extension": "^2.13.8",
+        "redux-thunk": "^2.3.0",
+        "sweetalert": "^2.1.0",
+        "tippy.js": "^3.0.6",
+        "universal-cookie": "^2.1.2"
+    },
+    "devDependencies": {
+        "eslint": "^5.15.3",
+        "eslint-config-airbnb": "^17.1.0",
+        "eslint-plugin-import": "^2.16.0",
+        "eslint-plugin-jsx-a11y": "^6.2.1",
+        "eslint-plugin-react": "^7.12.4"
+    },
+    "scripts": {
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "test": "react-scripts test --env=jsdom",
+        "eject": "react-scripts eject"
+    },
+    "browserslist": [
+        ">0.2%",
+        "not dead",
+        "not ie <= 11",
+        "not op_mini all"
+    ]
+}

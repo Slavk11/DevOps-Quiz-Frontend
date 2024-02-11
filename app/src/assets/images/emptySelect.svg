@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300">
+    <defs>
+        <style>
+            .cls-1,.cls-5{fill:none}.cls-1{stroke:#707070;stroke-dasharray:10}.cls-2{fill:#e6e6e6}.cls-3{fill:#444daf}.cls-4{fill:#868686}.cls-6{stroke:none}
+        </style>
+    </defs>
+    <g id="Select_-_SVG" data-name="Select - SVG" transform="translate(-801 -383)">
+        <g id="Rectangle_1447" class="cls-1" data-name="Rectangle 1447" transform="translate(801 383)">
+            <rect width="360" height="300" class="cls-6" rx="20"/>
+            <rect width="359" height="299" x=".5" y=".5" class="cls-5" rx="19.5"/>
+        </g>
+        <rect id="Rectangle_1448" width="250" height="62" class="cls-2" data-name="Rectangle 1448" rx="10" transform="translate(856 461)"/>
+        <rect id="Rectangle_1449" width="250" height="63" class="cls-2" data-name="Rectangle 1449" rx="10" transform="translate(856 541)"/>
+        <path id="Path_4044" d="M199.484 143.652h23.783l-47.53-47.525.1 66.135 15.945-15.48 10.152 25.018a4.154 4.154 0 1 0 7.7-3.123z" class="cls-3" data-name="Path 4044" transform="translate(886.766 489.41)"/>
+        <path id="Rectangle_1450" d="M0 0h16.608v16.608H0z" class="cls-4" data-name="Rectangle 1450" transform="translate(1035.928 568.928)"/>
+        <path id="Path_4049" d="M147.182 64.7l-46.931-46.928V1.928A1.928 1.928 0 0 0 98.323 0H81.714a1.928 1.928 0 0 0-1.928 1.928v16.609a1.928 1.928 0 0 0 1.928 1.928h14.649l.1 64.21a1.928 1.928 0 0 0 3.271 1.381l13.891-13.486 9.075 22.364a6.083 6.083 0 1 0 11.273-4.572L124.9 67.99h20.919a1.928 1.928 0 0 0 1.364-3.292zM83.643 3.857h12.751v12.751H83.643zm38.393 60.277a1.928 1.928 0 0 0-1.787 2.653L130.4 91.811a2.226 2.226 0 1 1-4.125 1.673l-10.149-25.017a1.928 1.928 0 0 0-3.13-.659l-12.681 12.311-.09-56.919 40.937 40.937z" class="cls-5" data-name="Path 4049" transform="translate(954.214 560)"/>
+    </g>
+</svg>

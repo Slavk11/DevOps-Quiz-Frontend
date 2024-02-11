@@ -1,0 +1,48 @@
+<header>
+        <!-- start navigation -->
+        <nav class="navbar navbar-default bootsnav navbar-fixed-top header-dark bg-transparent nav-box-width padding-four-lr">
+            <div class="container-content nav-header-container">
+                <div class="row">
+                    <!-- start logo -->
+                    <div class="col-lg-2 col-md-2 col-xs-5">
+                        <a href="/" title="Pofo" class="logo"><img src="/images/enquiz-logo.svg" data-rjs="/images/enquiz-logo.svg" class="logo-dark default" alt="Enquiz"></a>
+                    </div>
+                    <!-- end logo -->
+                    <div class="col-lg-8 col-md-8 col-xs-2 accordion-menu">
+                        <button type="button" class="navbar-toggle collapsed pull-right" data-toggle="collapse" data-target="#nav-mobile">
+                            <span class="sr-only">toggle navigation</span>
+                            <i class="fas fa-bars text-black"></i>
+                            <i class="fas fa-times text-black"></i>
+                        </button>
+                    </div>
+                    <div class="navbar-collapse collapse no-padding-right" id="navbar-collapse-toggle-1">
+                        <ul class="nav navbar-nav navbar-center text-normal" data-in="fadeIn" data-out="fadeOut">
+                            {{ range .Site.Params.Navigation.links }}
+                            <!-- start menu item -->
+                            <li class="dropdown megamenu-fw">
+                                <a href="{{ .url }}" >{{ .name }}</a>
+                                
+                            </li>
+                            <!-- end menu item -->
+                            {{ end }}
+                            
+                        </ul> 
+                    </div>
+                </div>
+                <div class="navbar-mobile" id="nav-mobile">
+                    <ul id="accordion" class="nav navbar-nav navbar-center text-normal" data-in="fadeIn" data-out="fadeOut">
+                        {{ range .Site.Params.Navigation.links }}
+                        <!-- start menu item -->
+                        <li class="dropdown megamenu-fw">
+                            <a href="{{ .url }}" >{{ .name }}</a>
+                            
+                        </li>
+                        <!-- end menu item -->
+                        {{ end }}
+                        
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- end navigation -->  
+    </header>

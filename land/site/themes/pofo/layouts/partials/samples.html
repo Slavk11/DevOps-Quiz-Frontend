@@ -1,0 +1,50 @@
+ <!-- start portfolio section -->
+ <section class="wow fadeIn" id="samples">
+    <div class="col-lg-9 col-sm-11 col-xs-12 text-center center-col margin-55px-bottom">
+        <h4 class="text-black center-col margin-lr-auto xs-width-100 xs-margin-15px-bottom">Готовые шаблоны квизов для вашего бизнеса</h4>
+    </div>
+    <!-- start filter content -->
+    <div class="container-content template-types">
+        <div class="row">
+            <div class="col-md-12 no-padding xs-padding-15px-lr">
+                <div class="filter-content overflow-hidden">
+                    <div class="templates-list">
+                        {{ range .Site.Params.Samples.showcase }}
+                        <script>
+                        (function () {
+                            new enquiz_ioLoader({
+                                quiz_hash:"{{.id}}",
+                                type: "float",
+                                button: "quiz_{{.id}}"
+                            })
+                        })()
+                        </script>
+                            <div class="template-item" data-type=.{{.theme_sys_name}}>
+                                <div class="portfolio-img position-relative text-center overflow-hidden">
+                                    <img src="{{ .image }}" alt=""/>
+                                    <div class="background-cover"></div>
+                                    <div class="portfolio-icon">
+                                        <a class="gallery-link" title="Просмотр" href="javascript:void(0)" id="quiz_{{.id}}">Просмотр </a>
+                                        <a href="/templates/{{.template_id}}/" title="Страница шаблона">Подробнее</a>
+                                    </div>
+                                </div>
+                                <div class="template-title">
+                                    <div class="portfolio-hover-main text-center">
+                                        <div class="portfolio-hover-box vertical-align-middle">
+                                            <div class="portfolio-hover-content position-relative">
+                                                <p class="text-medium-gray text-extra-small">{{.subtitle}}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        {{ end }}    
+                    </div>
+                    <a href="/templates/" class="btn-green">Больше шаблонов</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end filter content -->
+</section>
+<!-- end portfolio section -->

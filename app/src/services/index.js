@@ -1,0 +1,8 @@
+export { default as AuthService } from './AuthService'
+export { default as RecoveryService } from './RecoveryService'
+export { default as QuizzService } from './QuizzService'
+export { default as UploadService } from './UploadService'
+export { default as QuizzTemplatesService } from './QuizzTemplatesService'
+export { default as LeadService } from './LeadService'
+export { default as PackagesService } from './PackagesService'
+export { default as EmailProfileService } from './EmailProfileService'

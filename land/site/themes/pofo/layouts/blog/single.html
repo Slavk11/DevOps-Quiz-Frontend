@@ -1,0 +1,32 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+    {{ partial "header.html" . }}
+    
+    <body>
+        <!-- start header -->
+        {{ partial "nav.html" . }}
+        <!-- end header -->
+
+        <section class="blog-single">
+            <div class="col-12 blog-details-text last-paragraph-no-margin">
+                {{ .Content }}
+            </div>
+            <!-- <div class="col-12 margin-seven-bottom margin-eight-top">
+                <div class="divider-full bg-medium-light-gray"></div>
+            </div>             -->
+        </section>
+        <!-- end blog content section -->  
+
+        
+        
+        {{ partial "footer.html" . }}
+        <!-- end footer -->
+        <!-- start scroll to top -->
+        <a class="scroll-top-arrow" href="javascript:void(0);"><i class="ti-arrow-up"></i></a>  
+        <!-- end scroll to top -->
+        <!-- javascript libraries -->
+        {{ partial "js.html" . }}
+        
+    </body>
+</html>

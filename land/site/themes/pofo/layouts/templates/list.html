@@ -1,0 +1,102 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+    {{ partial "header.html" . }}
+    
+    <body>
+        <!-- start header -->
+        {{ partial "nav.html" . }}
+        <!-- end header -->
+
+
+        <!-- start portfolio section -->
+        <section class="wow fadeIn padding-45px-top  sm-padding-50px-top xs-padding-30px-top padding-5px-bottom">
+        <h3 class="text-center text-black font-weight-300 margin-40px-bottom">Шаблоны квизов</h3>
+        <div class="container templates-type-nav">
+            <div class="row">
+                <div class="col-md-12">
+                    <ul class="portfolio-filter nav nav-tabs border-none portfolio-filter-tab-1 font-weight-600 alt-font text-uppercase text-center margin-50px-bottom text-small sm-margin-40px-bottom xs-margin-20px-bottom">
+                            <li class="nav active"><a href="javascript:void(0);" data-filter="*" class="xs-display-inline light-gray-text-link text-very-small">Все разделы</a></li>
+                        {{ range .Site.Params.Categories.category }}
+                            <li class="nav"><a href="javascript:void(0);" data-filter=".{{.sys_name}}" class="xs-display-inline light-gray-text-link text-very-small">{{ .title }}</a></li>
+                        {{ end }}
+                    </ul>                                                                           
+                </div>
+            </div>
+        </div>
+        <!-- start filter content -->
+        <div class="container-content template-types">
+            <div class="row">
+                <div class="col-md-12 no-padding xs-padding-15px-lr">
+                    <div class="filter-content overflow-hidden">
+                        <div class="templates-list">
+                            {{ range .Site.Data.templates.quiz_templates }}
+                                <!-- <li class="grid-sizer"></li> -->
+                                <div class="template-item" data-type=.{{.theme_sys_name}}>
+                                    <div class="portfolio-img position-relative text-center overflow-hidden">
+
+                                        {{ if .background_image }}
+                                        <img src="{{ replace .background_image "s3-eu-west-2.amazonaws.com" "storage.yandexcloud.net" }}" alt="" />
+                                        {{ else }}
+                                        <img src="{{ replace .side_image "s3-eu-west-2.amazonaws.com" "storage.yandexcloud.net" }}" alt=""  />
+                                        {{ end }}
+    
+                                        <div class="background-cover"></div>
+                                        <div class="portfolio-icon">
+                                            <a class="gallery-link" title="Просмотр" href="javascript:void(0)" id="quiz_{{.id}}">Просмотр</a>
+                                            <a href="/templates/{{.id}}/" title="Страница шаблона">Подробнее</a>
+                                        </div>
+                                    </div>
+                                    <div class="template-title">
+                                        <div class="portfolio-hover-main text-center">
+                                            <div class="portfolio-hover-box vertical-align-middle">
+                                                <div class="portfolio-hover-content position-relative">
+                                                    <p class="text-medium-gray text-extra-small">{{.title}}</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <script>
+                                        (function () {
+                                            new enquiz_ioLoader({
+                                                template_id:"{{.id}}",
+                                                button: "quiz_{{.id}}",
+                                                type: "float",
+                                                async: false,
+                                                hash: "template_{{.id}}"
+                                            })
+                                        })()
+                                    </script>
+                                </div>
+                            {{ end }}
+
+                            
+                        </div>
+                        <script>
+                            (function () {
+                                new enquiz_ioLoader({
+                                    quiz_hash:"bgpaqak",
+                                    type: enquiz_ioLoader.EMBEDDED,
+                                    hash: "quiz_bgpaqak",
+                                    height: "700px"
+                                })
+                            })()
+              </script>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end filter content -->
+    </section>
+    <!-- end portfolio section -->
+            
+        {{ partial "footer.html" . }}
+        <!-- end footer -->
+        <!-- start scroll to top -->
+        <a class="scroll-top-arrow" href="javascript:void(0);"><i class="ti-arrow-up"></i></a>  
+        <!-- end scroll to top -->
+        <!-- javascript libraries -->
+        {{ partial "js.html" . }}
+        
+    </body>
+</html>

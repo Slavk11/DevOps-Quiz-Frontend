@@ -1,0 +1,106 @@
+{
+   "allow_skip_contacts":false,
+   "ask_contacts":[["name", true], ["phone", "required"], ["email", "required"], ["whatsapp", false], ["telegram", false], ["viber", false], ["skype", false]],
+   "background_image":"",
+   "button_text":"Пройти тест",
+   "discount_increase_by":0.5,
+   "discount_increment":true,
+   "discount_offer":false,
+   "discount_volume":5,
+   "elements_color":"#ff6161",
+   "enable_quiz":true,
+   "expert_image":"",
+   "expert_name":"Иван Конюхов",
+   "expert_position":"Ведущий инженер",
+   "initial_state":"cover",
+   "language":"ru",
+   "major_color":"#50C1E9",
+   "placement_type":"built-in",
+   "privacy_policy_text":"Введенные данные строго обрабатываются политикой строгой конфиденциальности",
+   "questions":[
+      {
+         "answers":[
+            {
+               "answer_units":"м",
+               "max_value":"30",
+               "min_value":"1",
+               "required":true,
+               "ui_input":true
+            }
+         ],
+         "image_placement":"right-image",
+         "question_kind":"numeric",
+         "question_title":"Укажите длину первой комнаты"
+      },
+      {
+         "answers":[
+            {
+               "answer_units":"м",
+               "max_value":"20",
+               "min_value":"1",
+               "required":true,
+               "ui_input":true
+            }
+         ],
+         "image_placement":"right-image",
+         "question_kind":"numeric",
+         "question_title":"Укажите ширину первой комнаты"
+      },
+      {
+         "answer_units":"м",
+         "answers":[
+            {
+               "answer_units":"м",
+               "max_value":"30",
+               "min_value":"1",
+               "required":true,
+               "ui_input":false
+            }
+         ],
+         "image_placement":true,
+         "question_kind":"numeric",
+         "question_title":"Укажите длину второй комнаты"
+      },
+      {
+         "answer_units":"м",
+         "answers":[
+            {
+               "answer_units":"м",
+               "required":true
+            }
+         ],
+         "image_placement":true,
+         "question_kind":"numeric",
+         "question_title":"Укажите ширину второй комнаты"
+      }
+   ],
+   "quiz_description":"Пройдите тест и получите расчет площади всех комнат в доме",
+   "quiz_result_text":"Спасибо за ваши ответы. Расчет стоимости площади: {RESULT} м2",
+   "quiz_sys_name":"Third",
+   "quiz_title":"Проверим ваше знание математики",
+   "request_contacts":true,
+   "request_contacts_button":"Так что там с моим отпуском в итоге?",
+   "request_contacts_details":"Введите ваши контакты чтобы увидеть результаты теста",
+   "request_contacts_title":"Мы вычисляем результаты",
+   "results":[
+      {
+         "result_description":"Тут начало длинного тексата из поля описания",
+         "result_kind":"text",
+         "result_title":"Вам необходим отпуск"
+      },
+      {
+         "result_description":"Тут начало длинного тексата из поля описания",
+         "result_kind":"text",
+         "result_title":"Вы похоже и так не особо устали..."
+      },
+      {
+         "result_kind":"link",
+         "result_url":"http://someurl.com/12345"
+      }
+   ],
+   "results_type":"computed",
+   "results_formula": "Q1A1*Q2A1+Q3A1*Q4A1",
+   "show_expert":false,
+   "show_results":true,
+   "side_image":"https://greentask.in/upload/original/attachments/18/06/07/26/bfad34e6-663a-4e5b-6e4b-b28725242c5e.png"
+}

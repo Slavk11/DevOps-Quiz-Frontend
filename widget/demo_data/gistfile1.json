@@ -1,0 +1,114 @@
+{
+   "allow_skip_contacts":false,
+   "ask_contacts":[["name", true], ["phone", "required"], ["email", "required"], ["whatsapp", false], ["telegram", false], ["viber", false], ["skype", false]],
+   "background_image":"https://greentask.in/upload/original/attachments/18/06/07/14/ca6d2722-efe1-4309-49a6-ea2c8fb817dd.jpeg",
+   "button_text":"Пройти тест",
+   "discount_increase_by":0.5,
+   "discount_increment":true,
+   "discount_offer":true,
+   "discount_volume":5,
+   "elements_color":"#ff6161",
+   "enable_quiz":true,
+   "expert_image":"",
+   "expert_name":"Иван Конюхов",
+   "expert_position":"Ведущий инженер",
+   "initial_state":"cover",
+   "language":"ru",
+   "major_color":"#50C1E9",
+   "placement_type":"built-in",
+   "privacy_policy_text":"Введенные данные строго обрабатываются политикой строгой конфиденциальности",
+   "questions":[
+      {
+         "allow_multiple":false,
+         "answers":[
+            {
+               "answer_description":"Чтобы в шубе",
+               "answer_title":"Похолоднее",
+               "result_binding":1,
+               "skip_to":"next",
+               "weight":10
+            },
+            {
+               "answer_description":"Чтобы в шортах",
+               "answer_title":"Потеплее",
+               "result_binding":2,
+               "skip_to":"next",
+               "weight":20
+            },
+            {
+               "answer_description":"Чтобы в купальнике",
+               "answer_title":"Пожарче",
+               "result_binding":3,
+               "skip_to":"next",
+               "weight":10
+            }
+         ],
+         "image_placement":"right-image",
+         "question_description":"От этого многое зависит",
+         "question_kind":"option",
+         "question_title":"Какой тип климата вам подходит"
+      },
+      {
+         "allow_multiple":false,
+         "answers":[
+            {
+               "answer_description":"Бррр",
+               "answer_image":"https://greentask.in/upload/original/attachments/18/06/07/14/fb74f39d-fd79-448e-42bf-522ab17a8c16.jpeg",
+               "answer_title":"Снег",
+               "result_binding":1,
+               "skip_to":"next",
+               "weight":20
+            },
+            {
+               "answer_description":"Лучше гор могут быть только горы, на которых еще не бывал",
+               "answer_image":"https://greentask.in/upload/original/attachments/18/06/07/14/a73171ba-e2ef-41a3-601d-973c8a57b19b.jpeg",
+               "answer_title":"Горы",
+               "result_binding":2,
+               "skip_to":"next",
+               "weight":20
+            },
+            {
+               "answer_description":"И буритто",
+               "answer_image":"https://greentask.in/upload/original/attachments/18/06/07/14/ca6d2722-efe1-4309-49a6-ea2c8fb817dd.jpeg",
+               "answer_title":"Море, пальмы",
+               "result_binding":3,
+               "skip_to":"next",
+               "weight":10
+            }
+         ],
+         "image_placement":"right-image",
+         "question_description":"Ну по-чесноку",
+         "question_kind":"option_image",
+         "question_title":"Какой пейзаж нравится больше"
+      }
+   ],
+   "quiz_description":"Пройдите тест и получите ответ. Квиз с фиксированными результатами.",
+   "quiz_result_text":"Спасибо за ваши ответы. Расчет стоимости: 100 рублей. В знак благодарности за потраченное время дарим скидку {DISCOUNT}%",
+   "quiz_sys_name":"First",
+   "quiz_title":"Куда отправиться в отпуск?",
+   "request_contacts":true,
+   "request_contacts_button":"Так что там с моим отпуском в итоге?",
+   "request_contacts_details":"Введите ваши контакты чтобы увидеть результаты теста",
+   "request_contacts_title":"Мы вычисляем результаты",
+   "results":[
+
+      {
+         "result_description":"Холодно, зато не жарко",
+         "result_kind":"text",
+         "result_title":"Мурманск"
+      },
+      {
+         "result_description":"Он же наш теперь, чего не съездить по <b>мостику-то</b>",
+         "result_kind":"text",
+         "result_title":"Крым"
+      },
+      {
+         "result_kind":"link",
+         "result_Url":"http://www.visitcalifornia.com/"
+      }
+   ],
+   "results_type":"fixed",
+   "show_expert":false,
+   "show_results":true,
+   "side_image":""
+}

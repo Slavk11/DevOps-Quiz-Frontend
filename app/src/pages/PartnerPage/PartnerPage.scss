@@ -1,0 +1,130 @@
+.partner-page{
+    >.row{
+        .card{
+            box-shadow: none !important;
+            .card-body{
+                padding-top: 0;
+                padding-bottom: 15px;
+                border-bottom: 1px solid #E2E2E2;
+                .col-lg-3{
+                    display: flex !important;
+                    flex-direction: column-reverse !important;
+                    .float-left{
+                        p{
+                            margin-bottom: 11px !important;
+                        }
+                    }
+                    .card-title{
+                        text-transform: uppercase;
+                        color: #000000;
+                        font-size: 17px;
+                    }
+                    .card-count{
+                        font-size: 28px;
+                    }
+                }
+            }
+        }
+    }
+    .partner-content{
+        display: flex;
+        justify-content: space-between;
+        >div{
+            display: flex;
+            flex-direction: column;
+        }
+        .partner-info{
+            width: 45%;
+            .card-info{
+                .card-header{
+                    padding-bottom: 0;
+                    text-transform: uppercase;
+                }
+                .card-body{
+                    padding-top: 10px;
+                    display: flex;
+                    align-items: center;
+                    i{
+                        cursor: pointer;
+                        font-size: 20px;
+                    }
+                    .btn-create{
+                        padding: 8px 30px;
+                    }
+                    fieldset{
+                        margin-right: 20px;
+                        margin-bottom: 0;
+                        &.partner-link{
+                            width: 100%;
+                            min-width: 400px;
+                            max-width: 600px;
+                        }
+                        &.partner-payment{
+                            max-width: 100px;
+                            position: relative;
+                            &::after{
+                                content: '₽';
+                                position: absolute;
+                                right: 10px;
+                                top: 11px;
+                                color: black;
+                                font-weight: normal;
+                                font-size: 16px;
+                            }
+                        }
+                        input{
+                            border: none !important;
+                            background: #F8F8F8;
+                            border-radius: 0;
+                            color: black;
+                            font-size: 16px;
+                            font-weight: normal;
+                        }
+                    }
+                }
+            }
+        }
+        .partner-about{
+            width: 35%;
+            .card-body{
+                .card-title{
+                    position: relative;
+                    margin-bottom: 18px;
+                    h4{
+                        color: black;
+                        font-size: 18px;
+                    }
+                    i{
+                        position: absolute;
+                        left: -40px;
+                        top: 0;
+                        color: #00C87F;
+                        font-size: 20px;
+                        font-weight: bold;
+                    }
+                }
+                .card-text{
+                    font-size: 16px;
+                    color: #6E6E6E;
+                    font-weight: 400;
+                }
+            }
+        }
+    }
+}
+
+.txt-dark{
+    color: #9B9B9B !important;
+  }
+  
+  .txt-green{
+    color: #00C87F !important;
+  }
+  
+  .txt-black{
+    color: #000000 !important;
+  }
+  
+  .txt-pink{
+    color: #E0186C !important;
+  }

@@ -1,0 +1,71 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+    {{ partial "header.html" . }}
+    
+    <body>
+        <!-- start header -->
+        {{ partial "nav.html" . }}
+        <!-- end header -->
+
+        <!-- start portfolio section -->
+        <section class="wow fadeIn padding-90px-top sm-padding-50px-top xs-padding-30px-top">
+                <h4 class="font-weight-400 text-extra-dark-gray margin-15px-bottom text-center">Квиз лендинги</h4>
+                <!-- start filter content -->
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-12 no-padding xs-padding-15px-lr">
+                            <div class="filter-content overflow-hidden">
+                                <ul class="portfolio-grid work-2col hover-option4 gutter-medium">
+                                    <li class="grid-sizer"></li>
+                                    {{ range .Pages.ByWeight }}
+                                    <!-- start portfolio item -->
+                                    <li class="grid-item web branding design wow fadeInUp">
+                                        <a href="{{.Permalink}}">
+                                            <figure>
+                                                <div class="portfolio-img bg-extra-dark-gray"><img src="https://resize.devops-quiz.com/cx0,cw1950,ch1500,900x500/{{ .Params.Img }}" alt=""/></div>
+                                                <figcaption>
+                                                    <div class="portfolio-hover-main text-center">
+                                                        <div class="portfolio-hover-box vertical-align-middle">
+                                                            <div class="portfolio-hover-content position-relative">
+                                                                <div class="bg-deep-pink center-col separator-line-horrizontal-medium-light3 margin-25px-bottom"></div>
+                                                                <span class="font-weight-600 letter-spacing-1 alt-font text-white text-uppercase margin-5px-bottom display-block">{{.Title}}</span>
+                                                                <!-- <p class="text-medium-gray text-uppercase text-extra-small no-margin-bottom">Branding and Identity</p> -->
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </figcaption>
+                                            </figure>
+                                        </a>
+                                    </li>
+                                    <!-- end portfolio item -->
+                                    {{ end }}
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- end portfolio section -->
+            <section id="order_template">
+                    <script>
+						(function () {
+							new enquiz_ioLoader({
+								quiz_hash:"uksssks"
+							})
+						})()
+					</script>
+                    
+                    </section>
+        
+        {{ partial "footer.html" . }}
+        <!-- end footer -->
+        <!-- start scroll to top -->
+        <a class="scroll-top-arrow" href="javascript:void(0);"><i class="ti-arrow-up"></i></a>  
+        <!-- end scroll to top -->
+        <!-- javascript libraries -->
+        {{ partial "js.html" . }}
+        
+    </body>
+</html>

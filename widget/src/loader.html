@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru-ru">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="shortcut icon" type="image/x-icon" href="https://enquiz.io/img/favicon.ico">
+	<link rel="icon" type="image/x-icon" href="https://enquiz.io/img/favicon.ico">
+    <title>Тест загрузчика</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
+          integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+</head>
+<body>
+    <button id="start_quiz" style="display: none;">Начать</button>
+    <a href="#popup:quiz_5aa84f60ee90d200185234af">тест</a>
+    <script type="text/javascript" src="quizloader.js"></script>
+    <div id="app1"></div>
+    <script>
+        (function () {
+            new enquiz_ioLoader({
+                quiz_hash: "qbxjgch",
+                type: enquiz_ioLoader.EMBEDDED,
+                // type: enquiz_ioLoader.FLOAT_BUTTON,
+                // template_id: "654170537497427969",
+                //width: "1050px"
+                height: "100vh",
+                //button_location: "left-top",
+                button: "start_quiz",
+                contacts:{email:"mail@mail.net", name:'Иутвук'},
+                hash: "popup:quiz_5aa84f60ee90d200185234af",
+                //show_on_load: true,
+                //async: false
+            })
+        })()
+    </script>
+</body>
+</html>

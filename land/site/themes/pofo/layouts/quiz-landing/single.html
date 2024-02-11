@@ -1,0 +1,134 @@
+<!DOCTYPE HTML>
+<html>
+
+    {{ partial "header.html" . }}
+    <body>
+
+        {{ partial "nav.html" . }}
+
+        <!-- start product banner section -->
+        <section class="no-padding ">
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+            <div class="container-fluid">
+                <div class="row">
+                        <div class="col-md-12 col-sm-12 col-xs-12 text-center margin-100px-bottom sm-margin-50px-bottom xs-margin-30px-bottom">
+                                <h4 class="font-weight-300 text-extra-dark-gray margin-15px-bottom">{{ .Title}}</h4>
+                                <span class="text-deep-pink text-large border-bottom border-color-deep-pink font-weight-300">Пример квиз лендинга</span>
+                            </div>
+                            <div class="col-md-12 col-sm-12 col-xs-12 text-center wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+                                    <a href="{{ .Params.Domain }}" target="_blank"><img src="https://resize.devops-quiz.com/cx0,cw1950,ch1500,1800x1000/{{ .Params.Img }}" alt="" /></a>
+                                </div>
+                </div>
+            </div>
+        </section>
+        <!-- end product banner section -->
+        <!-- start product information section -->
+        <section>
+            <div class="container">
+                <div class="row">
+                    
+                    <div class="col-md-5 col-sm-12 col-xs-12 col-md-offset-1 line-height-28 last-paragraph-no-margin sm-margin-50px-bottom xs-margin-30px-bottom wow fadeIn">
+                        <span class="text-large text-extra-dark-gray alt-font font-weight-600 margin-15px-bottom display-block">{{ .Content }}</span>
+                    </div>
+                    <div class="col-md-4 col-sm-12 col-xs-12 col-md-offset-1 line-height-26 wow fadeIn">
+                        <ul class="list-style-6 margin-twelve-left">
+                            <li class="margin-5px-bottom"><a class="btn btn-large btn-dark-gray md-margin-15px-bottom sm-display-table sm-margin-lr-auto" href="{{ .Params.Domain }}?demo=1" target="_blank"><i class="fas fa-window-restore icon-very-small margin-5px-right no-margin-left" aria-hidden="true"></i> Открыть демо редактор</a></li>
+                            <li class="margin-5px-bottom"><a class="btn btn-large btn-dark-gray md-margin-15px-bottom sm-display-table sm-margin-lr-auto" href="https://editor-demo.devops-quiz.com/?demo=1" target="_blank"><i class="fas fa-window-restore icon-very-small margin-5px-right no-margin-left" aria-hidden="true"></i> Открыть демо редактор 2</a></li>
+                            <li class="margin-5px-bottom"><a class="btn btn-large btn-transparent-black md-margin-15px-bottom sm-display-table sm-margin-lr-auto" href="https://app.devops-quiz.com/register"><i class="fas fa-plus icon-very-small margin-5px-right no-margin-left" aria-hidden="true"></i> Создать такой же за 15 минут</a></li>
+                            <li class="margin-5px-bottom"><a href="/templates/" class="btn btn-large btn-dark-gray text-large border-radius-4 md-margin-15px-bottom sm-display-table sm-margin-lr-auto"><i class="fas fa-arrow-left icon-very-small margin-5px-right no-margin-left" aria-hidden="true"></i> Вернуться к списку лендингов</a></li>
+                            
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end product information section -->
+
+
+        <section class="no-padding-bottom wow fadeIn">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-7 col-sm-12 col-xs-12 center-col text-center margin-100px-bottom xs-margin-40px-bottom">
+                            <div class="position-relative overflow-hidden width-100">
+                                <span class="text-small text-outside-line-full alt-font font-weight-600 text-uppercase">Конструктор квизов Enquiz</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feature-box feature-box-7 equalize xs-equalize-auto">
+                        <!-- start feature item -->
+                        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 no-padding xs-margin-five-bottom wow fadeInLeft last-paragraph-no-margin">
+                            <div class="box">
+                                <div class="content">
+                                    <figure>
+                                        <i class="icon-hotairballoon icon-extra-medium text-medium-gray margin-15px-bottom"></i>
+                                        <span class="alt-font text-extra-dark-gray display-block margin-10px-bottom">Современные технологии</span>
+                                        <div class="details">
+                                            <p class="width-65 center-col">Только самие свежие идеи и тенденции</p>
+                                        </div>
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end feature item -->
+                        <!-- start feature item -->
+                        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 no-padding xs-margin-five-bottom wow fadeInLeft last-paragraph-no-margin" data-wow-delay="0.2s">
+                            <div class="box">
+                                <div class="content">
+                                    <figure>
+                                        <i class="icon-bike icon-extra-medium text-medium-gray margin-15px-bottom"></i>
+                                        <span class="alt-font text-extra-dark-gray display-block margin-10px-bottom">Быстрый старт</span>
+                                        <div class="details">
+                                            <p class="width-65 center-col">Начните получать заявки уже через 30 минут</p>
+                                        </div>
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end feature item -->
+                        <!-- start feature item -->
+                        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 no-padding xs-margin-five-bottom wow fadeInLeft last-paragraph-no-margin" data-wow-delay="0.4s">
+                            <div class="box md-no-border-left md-no-border-top">
+                                <div class="content">
+                                    <figure>
+                                        <i class="icon-chat icon-extra-medium text-medium-gray margin-15px-bottom"></i>
+                                        <span class="alt-font text-extra-dark-gray display-block margin-10px-bottom">Дружественная поддержка</span>
+                                        <div class="details">
+                                            <p class="width-65 center-col">Мы всегда на связи и помогаем увеличивать конверсию</p>
+                                        </div>
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end feature item -->
+                        <!-- start feature item -->
+                        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 no-padding wow fadeInLeft last-paragraph-no-margin" data-wow-delay="0.6s">
+                            <div class="box md-no-border-top">
+                                <div class="content">
+                                    <figure>
+                                        <i class="icon-layers icon-extra-medium text-medium-gray margin-15px-bottom"></i>
+                                        <span class="alt-font text-extra-dark-gray display-block margin-10px-bottom">Уникальные форматы квизов</span>
+                                        <div class="details">
+                                            <p class="width-65 center-col">Функциональные, удобные и малоизвестные форматы</p>
+                                        </div>
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end feature item -->
+                    </div>
+                </div>
+            </section> 
+                    {{ partial "footer.html" . }}
+                    <!-- end footer -->
+                    <!-- start scroll to top -->
+                    <a class="scroll-top-arrow" href="javascript:void(0);"><i class="ti-arrow-up"></i></a>  
+                    <!-- end scroll to top -->
+                    <!-- javascript libraries -->
+                    {{ partial "js.html" . }}
+
+    </body>
+</html>

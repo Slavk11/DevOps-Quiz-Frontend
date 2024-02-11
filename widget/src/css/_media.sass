@@ -1,0 +1,479 @@
+@import "vars"
+
+/*==========  Desktop First  ==========*/
+
+// ≥1200px
++media-breakpoint-down(lg)
+
+// ≥992px
++media-breakpoint-down(md)
+    .cover-content
+        >div
+            >div
+                flex: 0 0 100% !important
+                max-width: 100% !important
+        .subdivtext
+            // padding: 80px 80px 90px 80px
+    .container.quiz-modal__container
+        max-width: 100%!important
+        // height: 100% !important
+    .heading__main
+        font-size: 35px
+        line-height: 42px !important
+    .empty
+        height: 18vh
+    .button__popup
+        // padding: 15px
+        font-size: $font-size-default
+    .quiz-form__radio
+        // margin-bottom: 40px
+    .progressbar
+        max-width: 100%
+    .border //.discount__wrapper
+        margin-top: 20px
+        //max-width: 445.5px
+        //width: 100%
+    //.specialist__wrapper
+        margin-left: 10px
+    //.discount__wrapper
+        margin-right: 10px
+    .discount__heading
+        margin-bottom: 0
+        &::after
+            display: none
+    .discout__img
+        margin-right: 15px
+    .specialist
+        margin-bottom: 0
+        // margin-right: 30px
+    .specialist__description
+        margin-bottom: 0
+
+// ≥768px
++media-breakpoint-down(sm)
+    .motivator-header
+        .motivator-title
+            min-height: 50px
+    .hint__wrapper
+        margin-bottom: 10px
+    .specialist__wrapper
+        margin-bottom: 20px
+
+    .quiz__logo-mobile
+        width: 115px
+        height: 35px
+        margin-left: 15%
+
+    .checker__wrapper
+        width: 100%
+    .quiz-form__workplace
+        max-width: 527px!important
+        height: 235px
+    .semi-screen
+        height: 100%
+        border-radius: 0
+    .swiper-button-next
+        right: 10px
+    .swiper-button-next-widget
+        right: 0
+
+// ≥576px
++media-breakpoint-down(xs)
+    //new version
+    .cover-content.with-img > div > div.cover-content-right-site
+        height: auto
+    // .main-section, .quiz, .quiz-modal, .quiz-modal__container, .quiz-custom-content, body
+    //     height: 94vh !important
+    //     min-height: 94vh !important
+    //     max-height: 94vh !important
+    //     overflow-y: auto !important
+    .main-section.motivator-container
+        >div
+            padding-top: 35px
+
+    .quiz__logo
+        //width: 85%
+        //height: 90%
+        //margin-left: 15%
+    .discount__wrapper,.specialist__wrapper
+        max-width: 100%
+        margin: 10px 0
+    .discount__wrapper
+        margin-top: 0!important
+    .widget-slider
+        max-width: 96%
+    .widget-form__workplace
+        height: 120px
+    .widget-workplace__image
+        max-width: 100px
+        max-height: 185px
+    .quiz-form__workplace
+        height: 155px
+    .workplace__checker.widget-workplace__checker
+        top: -25px
+        left: -30px
+        font-size: 15px
+    .mobile
+        margin-top: 20px
+        margin-bottom: 60px
+        &.navigation
+            margin-bottom: 10px
+            position: fixed
+            bottom: 0
+            right: 20px
+            left: 20px
+            padding-right: 20px
+
+    .right-block
+        height: auto
+
+    .hint__wrapper
+        height: 280px
+@media (max-width: 1024px)
+    .quiz-custom-content-base
+        .is-contact-form .quiz__question-block form .contacts-side
+            grid-template-columns: 1fr !important
+            padding-top: 20px !important
+            padding-bottom: 20px !important
+    .is-contact-form
+        .quiz__question-block
+            max-height: calc(100% - 213px) !important
+    .quiz__question-block.quiz__question-block
+        max-height: calc(100% - 237px)
+    .quiz__discount.bottom
+        display: block !important
+        margin-right: auto
+    .contacts-side
+        grid-template-columns: repeat(auto-fill, 48%)
+    .cover-content.with-img
+        > div
+            > div
+                height: 50vh
+    .cover-content.with-img
+        > div
+            height: unset
+    .cover-content-right-site
+        border-bottom-right-radius: 10px
+        border-bottom-left-radius: 10px
+        border-top-right-radius: 0
+        padding: 75px 35px !important
+    .cover-content.with-img > div
+        .img-responsive
+            border-top-right-radius: 10px
+    #quiz__title
+        order: -2
+    .heading__main
+        line-height: 56px
+@media (max-width: 768px)
+    .quiz-custom-content-base.is-contact-form
+        padding: 0px 20px 15px !important
+        .quiz__question-block
+            max-height: calc(100% - 60px)
+        .quiz-custom-content-base_title-container
+            padding-top: 15px !important
+            .quiz__title
+                margin-top: 0
+    .quiz-modal
+        overflow-y: hidden !important
+    .quiz-form__salary .textarea_input
+        min-height: unset !important
+    .discount__wrapper.bottom p
+        flex-wrap: wrap
+    .navigation__buttons .navigation__button
+        width: 140px
+    .desktop.quiz__footer
+        position: fixed !important
+        width: 96%
+        transform: translateX(-50%)
+        left: 50% !important
+        padding-bottom: 15px !important
+        bottom: 45px !important
+        border-bottom-left-radius: 10px
+        border-bottom-right-radius: 10px
+        z-index: 9999999
+    .main-section .quiz-modal .quiz-modal__container.container
+        min-height: unset !important
+        .quiz__container
+            overflow-y: auto
+            // min-height: 94vh !important
+    .quiz-modal
+        margin-bottom: 45px !important
+    .quiz-custom-content-base .quiz__question-block
+        height: unset !important
+    .quiz-custom-content-base
+        overflow: hidden !important
+        // max-height: 600px
+    .desktop.quiz__footer
+        padding-left: 10px !important
+        padding-right: 10px !important
+@media (max-width: 678px)
+    .confidential
+        text-align: center
+    .css-2b097c-container
+        max-width: unset
+        width: 100%
+    .css-4ljt47-MenuList
+        max-height: unset !important
+    .motivator-button.with-image .label
+        min-height: 240px
+        >span>span
+            margin: auto !important
+            // word-break: break-all
+@media (max-width: 576px)
+    .custom-res-button
+        font-size: 12px !important
+    .quiz-modal
+        margin-top: 40px !important
+        .enquiz_close
+            right: 6% !important
+            top: 12px !important
+    .desktop.quiz__footer
+        // width: calc(92% + 13px)
+    .quiz-form__contacts-messengers
+        .col-12
+            padding-right: 0 !important
+            padding-left: 0 !important
+            padding-top: 10px
+    .cover-content-contacts
+        flex-direction: column
+        justify-content: center
+        margin-bottom: 0
+
+        &.bottom, &.bottom-with-img
+            justify-content: center
+            align-items: center
+    
+        div
+            width: 100%
+            p
+                text-align: center
+                width: 80%
+        div:first-child
+            display: flex
+            align-items: center
+            justify-content: center
+            margin-bottom: 15px
+        div:last-child
+            display: flex
+            align-items: center
+            justify-content: center
+            p
+                margin-bottom: 46px
+@media (max-width: 574px)
+    .quiz__question-block
+        max-height: calc(100% - 77px) !important
+    .is-contact-form
+        .quiz__question-block
+            max-height: calc(100% - 77px) !important
+    .quiz__discount.bottom
+        margin-right: unset
+        .discount__wrapper.bottom p
+            flex-wrap: wrap
+    .motivator-header .motivator-result-description p.motivator-title
+        font-size: 18px !important
+    .cover-content-block .subdivtext-logo
+        bottom: 55px !important
+    .button__popup
+        white-space: unset !important
+        padding: 30px 25px
+    .subdivtext
+        margin: 20px 0 70px
+    .quiz-form__file > .row.upoad-button
+        margin-right: 5px !important
+        margin-left: 5px !important
+    .cover-content-block
+        display: flex
+        align-items: center
+        justify-content: center
+    .cover-content.with-img
+        > div
+            > div
+                height: 100%
+    .navigation__buttons
+        justify-content: center !important
+    .quiz__discount.bottom
+        display: block !important
+    .text-left, .quiz__footer-logo
+        display: none
+    #quiz__title
+        order: -2
+    .right-side
+        &.mobile
+            order: -1
+            padding: 10px !important
+    .motivator-main-container
+        overflow: auto
+    .cover-content.with-img > div
+        // padding: 5vh 15px 60px !important
+        .img-responsive
+            max-height: 50vh
+            margin-bottom: 0
+        .heading__main
+            font-size: 24px
+            line-height: 30px !important
+        .subheading__main
+            font-size: 16px
+    .right-block__custom-mobile .specialist__wrapper .specialist img
+        border-radius: 100%
+    .hint__heading, .progressbar__description
+        font-size: 12px
+    .radio__description
+        font-size: 14px
+    input[type=radio]
+        margin-right: 10px
+    .heading__main
+        font-size: 24px
+        line-height: 32px !important
+        margin-bottom: 20px
+    .cover-content .subdivtext
+        padding: 40px 20px
+    .subheading__main
+        font-size: 18px
+        line-height: 22px
+        font-weight: 400
+    .navigation__button
+        &.prev
+            width: 60px
+            height: 60px
+            border-radius: 180px
+            span
+                display: none
+            .prev_icon
+                display: inline-block
+                font-size: 40px
+        &.next
+            width: 150px
+    .discount__heading
+        display: block
+    .specialist
+        margin-right: 0
+    .specialist__info
+        margin-left: 5px
+    .specialist__avatar
+        width: 50px
+        height: 50px
+        border-radius: 100%
+    .quiz-form__workplace
+        max-width: 485px!important
+        width: 99%
+    .quiz__logo-final
+        width: 115px
+        height: 35px
+    .quiz__question-title
+        span
+            display: none
+    .quiz-custom-content-base_title
+        display: inline-block
+        margin-bottom: 10px
+        // padding: 0 15px
+    .quiz__question
+        margin: 0
+    .wrapper__form-mobile
+        >form
+            flex-direction: column
+        label
+            order: -1
+            margin-bottom: 0
+    .quiz-form__salary
+        &.range-picker
+            align-items: start
+    .main-section
+        display: flex
+        overflow: hidden
+        height: 100%
+        min-width: 100%
+        width: 1px
+        overflow-y: auto !important
+        .quiz-modal
+
+            .quiz-modal__container.container
+                height: 100% !important
+@media (max-width: 544px)
+    .custom-tooltip
+        max-height: 15px
+    .desktop.quiz__footer
+        margin-bottom: 0px !important
+@media (max-width: 425px)
+    .quiz-custom-content-base
+        overflow-x: hidden !important
+    .quiz-custom-content-base .navigation__button.next
+        margin-right: 0 !important
+        margin-left: 5px !important
+    .quiz-custom-content-base .navigation__button.prev
+        margin-left: 5px !important
+    .image-container .workplace .workplace-group
+        min-height: 230px
+    .navigation__button.next
+        width: 125px
+    .navigation__button.prev
+        min-width: 60px
+    .motivator-button .label
+        padding: 8px 12px !important
+    .motivator-header
+        .motivator-title
+            min-height: 50px
+    .motivator-answers-content
+        padding-bottom: 0 !important
+    .switch-with-input .custom_block__switcher > .quiz-form__salary
+        left: 60px
+    .quiz-custom-content .right-side > .specialist-side .specialist-image
+        width: 55px !important
+        height: 55px !important
+        min-width: 55px !important
+        min-height: 55px !important
+        &::after
+            right: 4px
+            bottom: 6px
+            width: 8px
+            height: 8px
+    .discount__wrapper
+        justify-content: center!important
+    .discount__heading
+        //margin: 10px
+    .specialist
+        margin-bottom: 10px
+    .specialist__description
+        br
+            display: none
+    input[type=number]
+        width: 80%
+    input[type=range]
+        width: auto
+        max-width: 100%
+    .quiz-form__workplace
+        max-width: 405px!important
+        width: 99%
+@media (max-width: 525px)
+    .cover-content.with-img > div
+        height: auto !important
+        margin-top: 2vh
+    .cover-content.with-img > div > div .logo-motivator
+        bottom: -45px
+    #main-section-motivator .cover-content-right-site h1
+        font-size: 26px !important
+        margin-bottom: 15px
+        line-height: 32px !important
+    .cover-content.with-img > div > div.cover-content-right-site .cover-content-right-site-aside
+        height: 100%
+    .cover-content.with-img > div > div .button
+        margin-top: 20px !important
+/*==========  Mobile First  ==========*/
+
+// ≤576px
++media-breakpoint-up(sm)
+
+// ≤768px
++media-breakpoint-up(md)
+
+// ≤992px
++media-breakpoint-up(lg)
+
+// ≤1200px
++media-breakpoint-up(xl)
+
+@media (max-width: 350px)
+    .quiz-custom-content-base .navigation__button.next
+        margin-right: 0 !important
+        margin-left: 5px !important
+    .quiz-custom-content-base .navigation__button.prev
+        margin-left: 5px !important
