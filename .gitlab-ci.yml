@@ -1,0 +1,30 @@
+include:
+  - project: 'slavk11/ci-lib'
+    file: '/frontend/build.yml'
+    ref: feature/init-ci-lib
+
+stages:
+  - build
+variables:
+  IMAGE_TAG: "$CI_COMMIT_SHORT_SHA"
+  YC_REGISTRY: "cr.yandex/crpd87adl3oop0ieiuk7"
+
+build:app:
+  extends: .frontend-build-base
+  rules:
+    - changes:
+        - app/**/*
+        - .gitlab-ci.yml
+  script:
+    - docker build -t "$YC_REGISTRY/app:$IMAGE_TAG" -f app/Dockerfile app/
+    - docker push "$YC_REGISTRY/app:$IMAGE_TAG"
+
+build:land:
+  extends: .frontend-build-base
+  rules:
+    - changes:
+        - land/**/*
+        - .gitlab-ci.yml
+  script:
+    - docker build -t "$YC_REGISTRY/land:$IMAGE_TAG" -f land/Dockerfile land/
+    - docker push "$YC_REGISTRY/land:$IMAGE_TAG"
