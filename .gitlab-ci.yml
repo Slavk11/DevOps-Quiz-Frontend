@@ -29,3 +29,4 @@ build:land:
     - docker build -t "$YC_REGISTRY/land:$IMAGE_TAG" -f land/Dockerfile land/
     - docker push "$YC_REGISTRY/land:$IMAGE_TAG"
 
+
