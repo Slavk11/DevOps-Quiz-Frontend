@@ -1,4 +1,3 @@
 FROM caddy
 
-
-ADD ./site/public /var/www/html
+ADD ./site/public /usr/share/caddy
