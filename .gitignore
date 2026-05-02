@@ -30,3 +30,5 @@ dist/
 *.tmp
 *.bak
 tmp/
+
+land/site/public/
