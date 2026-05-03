@@ -8,7 +8,7 @@ workflow:
 include:
   - project: 'slavk11/ci-lib'
     file: '/frontend/build.yml'
-    ref: feature/init-ci-lib
+    ref: master
 
 stages:
   - build
