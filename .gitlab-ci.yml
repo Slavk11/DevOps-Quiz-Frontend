@@ -9,9 +9,14 @@ include:
   - project: 'slavk11/ci-lib'
     file: '/frontend/build.yml'
     ref: master
+  - project: 'slavk11/ci-lib'
+    file: '/frontend/deploy.yml'
+    ref: master
 
 stages:
   - build
+  - deploy
+
 variables:
   IMAGE_TAG: "$CI_COMMIT_SHORT_SHA"
   YC_REGISTRY: "cr.yandex/crpd87adl3oop0ieiuk7"
@@ -36,4 +41,28 @@ build:land:
     - docker build -t "$YC_REGISTRY/land:$IMAGE_TAG" -f land/Dockerfile land/
     - docker push "$YC_REGISTRY/land:$IMAGE_TAG"
 
+deploy:app:
+  extends: .frontend-deploy-base
+  variables:
+    SERVICE: app
+  needs:
+    - job: build:app
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      changes:
+        - app/**/*
+        - .gitlab-ci.yml
+      when: manual
 
+deploy:land:
+  extends: .frontend-deploy-base
+  variables:
+    SERVICE: land
+  needs:
+    - job: build:land
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      changes:
+        - land/**/*
+        - .gitlab-ci.yml
+      when: manual
