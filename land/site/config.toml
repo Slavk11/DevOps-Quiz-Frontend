@@ -1,4 +1,4 @@
-baseURL = "https://devops-quiz.com/"
+baseURL = "https://hex-server.site/"
 languageCode = "ru-ru"
 title = "Devops quiz - продвинутый конструктор квизов с базой шаблонов"
 
@@ -28,12 +28,12 @@ theme = "pofo"
 
     [[params.navigation.links]]
     name = "Вход"
-    url = "https://app.devops-quiz.com"
+    url = "https://app.hex-server.site"
 
 
     [[params.navigation.links]]
     name = "Регистрация"
-    url = "https://app.devops-quiz.com/register"
+    url = "https://app.hex-server.site/register"
 
     # Add custom links here by uncommenting code below. To remove links just delete
     # the [[params.navigation.links]] map associated with that link. Copy and paste
@@ -45,12 +45,12 @@ theme = "pofo"
     # Button Style 1
     [[params.navigation.button1]]
     name = "Создать квиз"
-    url = "https://app.devops-quiz.com/register"
+    url = "https://app.hex-server.site/register"
 
     # Button Style 2
     [[params.navigation.button2]]
     name = "Войти"
-    url = "https://app.devops-quiz.com"
+    url = "https://app.hex-server.site"
 
 
   [params.banner]
