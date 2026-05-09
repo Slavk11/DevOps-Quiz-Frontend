@@ -66,3 +66,43 @@ deploy:land:
         - land/**/*
         - .gitlab-ci.yml
       when: manual
+
+deploy:app:dynamic:
+  extends: .frontend-deploy-base
+  variables:
+    SERVICE: app
+    # CI_COMMIT_REF_SLUG is the branch name normalized for use in URLs:
+    # lowercase, '/' and '_' replaced with '-', truncated to 63 chars.
+    RELEASE_NAME: "app-$CI_COMMIT_REF_SLUG"
+    INGRESS_HOST: "app-$CI_COMMIT_REF_SLUG.hex-server.site"
+  needs:
+    - job: build:app
+  rules:
+    # Run on any branch except master, when the app code or the
+    # pipeline config changed.
+    - if: $CI_COMMIT_BRANCH != "master" && $CI_COMMIT_BRANCH
+      changes:
+        - app/**/*
+        - .gitlab-ci.yml
+  environment:
+    # GitLab UI will show this in Operate -> Environments. Each branch
+    # gets its own environment row, with a button to open the URL.
+    name: review/app/$CI_COMMIT_REF_SLUG
+    url: http://app-$CI_COMMIT_REF_SLUG.hex-server.site
+
+deploy:land:dynamic:
+  extends: .frontend-deploy-base
+  variables:
+    SERVICE: land
+    RELEASE_NAME: "land-$CI_COMMIT_REF_SLUG"
+    INGRESS_HOST: "land-$CI_COMMIT_REF_SLUG.hex-server.site"
+  needs:
+    - job: build:land
+  rules:
+    - if: $CI_COMMIT_BRANCH != "master" && $CI_COMMIT_BRANCH
+      changes:
+        - land/**/*
+        - .gitlab-ci.yml
+  environment:
+    name: review/land/$CI_COMMIT_REF_SLUG
+    url: http://land-$CI_COMMIT_REF_SLUG.hex-server.site
