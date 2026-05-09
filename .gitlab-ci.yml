@@ -11,7 +11,7 @@ include:
     ref: master
   - project: 'slavk11/ci-lib'
     file: '/frontend/deploy.yml'
-    ref: feature/dynamic-environments # Вернуть master после теста
+    ref: master
 
 stages:
   - build
